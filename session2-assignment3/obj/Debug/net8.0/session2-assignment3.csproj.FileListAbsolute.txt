@@ -1,0 +1,14 @@
+E:\backend course\session2\session2-assignment3\bin\Debug\net8.0\session2-assignment3.exe
+E:\backend course\session2\session2-assignment3\bin\Debug\net8.0\session2-assignment3.deps.json
+E:\backend course\session2\session2-assignment3\bin\Debug\net8.0\session2-assignment3.runtimeconfig.json
+E:\backend course\session2\session2-assignment3\bin\Debug\net8.0\session2-assignment3.dll
+E:\backend course\session2\session2-assignment3\bin\Debug\net8.0\session2-assignment3.pdb
+E:\backend course\session2\session2-assignment3\obj\Debug\net8.0\session2-assignment3.GeneratedMSBuildEditorConfig.editorconfig
+E:\backend course\session2\session2-assignment3\obj\Debug\net8.0\session2-assignment3.AssemblyInfoInputs.cache
+E:\backend course\session2\session2-assignment3\obj\Debug\net8.0\session2-assignment3.AssemblyInfo.cs
+E:\backend course\session2\session2-assignment3\obj\Debug\net8.0\session2-assignment3.csproj.CoreCompileInputs.cache
+E:\backend course\session2\session2-assignment3\obj\Debug\net8.0\session2-assignment3.dll
+E:\backend course\session2\session2-assignment3\obj\Debug\net8.0\refint\session2-assignment3.dll
+E:\backend course\session2\session2-assignment3\obj\Debug\net8.0\session2-assignment3.pdb
+E:\backend course\session2\session2-assignment3\obj\Debug\net8.0\session2-assignment3.genruntimeconfig.cache
+E:\backend course\session2\session2-assignment3\obj\Debug\net8.0\ref\session2-assignment3.dll
